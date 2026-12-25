@@ -1,5 +1,3 @@
-"""Validate the site offline and run the tests in bin/."""
-
 import argparse
 import os
 import sys

@@ -1,5 +1,3 @@
-"""Offline validation of the generated static site."""
-
 import hashlib
 import json
 import re
